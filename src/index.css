@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html, body, #root {
+    @apply h-screen w-screen overflow-hidden;
+  }
+  body {
+    @apply antialiased bg-[#0a0a0c] text-white;
+    background-image: 
+      radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+      linear-gradient(to bottom, #0a0a0c, #111114);
+    background-size: 40px 40px, 100% 100%;
+  }
+}
+
+.gaming-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl shadow-2xl;
+}
+
+.glow-red {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.15);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.15);
+}
+
+::selection {
+  @apply bg-white text-black;
+}

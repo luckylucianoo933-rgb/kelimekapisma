@@ -1,0 +1,21 @@
+export const WORD_LIST = [
+  "ELMA", "ARMUT", "KİTAP", "KALEM", "MASA", "SANDALYE", "BİLGİSAYAR", "TELEFON", "ARABA", "UÇAK",
+  "GEMİ", "TREN", "EV", "OKUL", "HASTANE", "DOKTOR", "ÖĞRETMEN", "MÜHENDİS", "AVUKAT", "POLİS",
+  "ASKER", "DENİZ", "GÖL", "NEHİR", "DAĞ", "ORMAN", "AĞAÇ", "ÇİÇEK", "GÜNEŞ", "AY",
+  "YILDIZ", "BULUT", "YAĞMUR", "KAR", "RÜZGAR", "FIRTINA", "ŞİMŞEK", "TOPRAK", "TAŞ", "KUM",
+  "ALTIN", "GÜMÜŞ", "DEMİR", "BAKIR", "ÇELİK", "PLASTİK", "CAM", "KAĞIT", "KUMAŞ", "DERİ",
+  "EKMEK", "SU", "SÜT", "PEYNİR", "ZEYTİN", "YUMURTA", "ET", "BALIK", "TAVUK", "SEBZE",
+  "MEYVE", "ŞEKER", "TUZ", "BİBER", "YAĞ", "BAL", "REÇEL", "ÇAY", "KAHVE", "MEYVE SUYU",
+  "CEKET", "PANTOLON", "GÖMLEK", "ELBİSE", "ETEK", "AYAKKABI", "ÇORAP", "ŞAPKA", "ELDİVEN", "ATKI",
+  "SAAT", "GÖZLÜK", "CÜZDAN", "ÇANTA", "ANAHTAR", "KAPI", "PENCERE", "DUVAR", "TAVAN", "TABAN",
+  "MUTFAK", "BANYO", "SALON", "YATAK ODASI", "BAHÇE", "BALKON", "GARAJ", "ÇATI", "MERDİVEN", "ASANSÖR",
+  "KEDİ", "KÖPEK", "KUŞ", "AT", "İNEK", "KOYUN", "KEÇİ", "TAVŞAN", "ASLAN", "KAPLAN",
+  "FİL", "ZÜRAFA", "MAYMUN", "YILAN", "BALİNA", "YUNUS", "KÖPEKBALIĞI", "KARTAL", "BAYKUŞ", "PAPAĞAN",
+  "TÜRKİYE", "İSTANBUL", "ANKARA", "İZMİR", "BURSA", "ANTALYA", "ADANA", "KONYA", "GAZİANTEP", "ŞANLIURFA",
+  "AVRUPA", "ASYA", "AFRİKA", "AMERİKA", "AVUSTRALYA", "DÜNYA", "MARS", "JÜPİTER", "SATÜRN", "VENÜS",
+  "FUTBOL", "BASKETBOL", "VOLEYBOL", "TENİS", "YÜZME", "KOŞU", "BİSİKLET", "SATRANÇ", "TAVLA", "OKEY",
+  "PİYANO", "GİTAR", "KEMAN", "DAVUL", "FLÜT", "ŞARKI", "MÜZİK", "DANS", "TİYATRO", "SİNEMA",
+  "RESİM", "HEYKEL", "MİMARİ", "EDEBİYAT", "TARİH", "COĞRAFYA", "MATEMATİK", "FİZİK", "KİMYA", "BİYOLOJİ",
+  "SABAH", "ÖĞLE", "AKŞAM", "GECE", "DÜN", "BUGÜN", "YARIN", "HAFTA", "AY", "YIL",
+  "KIRMIZI", "MAVİ", "YEŞİL", "SARI", "TURUNCU", "MOR", "PEMBE", "SİYAH", "BEYAZ", "GRİ"
+];
